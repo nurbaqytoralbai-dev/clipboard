@@ -1,0 +1,124 @@
+.container {
+  width: 1000px;
+  height: 2000px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(16, 1fr);
+  place-content: center;
+  font-family: sans-serif;
+}
+header {
+  background-image: url("images/bg-header-desktop.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  grid-column: 1/7;
+  grid-row: 1/5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+}
+.ios {
+  font-size: 15px;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  background-color: #26baa5;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.mac {
+  font-size: 15px;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  background-color: #6174ff;
+  margin-left: 10px;
+  cursor: pointer;
+}
+header p {
+  color: gray;
+}
+.main {
+  grid-column: 1/7;
+  grid-row: 5/9;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+}
+.main img {
+  width: 400px;
+  height: 300px;
+}
+.middle {
+  grid-column: 1/7;
+  grid-row: 8/11;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.middle img {
+  width: 500px;
+  height: 260px;
+}
+.txthead {
+  grid-column: 3/5;
+  grid-row: 11/12;
+}
+.txthead p {
+  color: gray;
+}
+.imgrow1 {
+  grid-column: 2/6;
+  grid-row: 12/14;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.plain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+.plain p {
+  align-items: center;
+}
+.plaim {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0;
+}
+.imgrow2 {
+  display: flex;
+  grid-column: 1/7;
+  grid-row: 14/16;
+  overflow: hidden;
+  justify-content: space-between;
+}
+.imgrow2 img {
+  width: 70px;
+  height: 50px;
+}
+.last {
+  grid-column: 2/6;
+  grid-row: 16/17;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
